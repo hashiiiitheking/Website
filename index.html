@@ -1,0 +1,1181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lakbay PH</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section id="loader" class="page active">
+    <div class="loader-box">
+      <img class="loader-logo" src="logo.png" alt="Lakbay PH logo">
+      <div class="bar"><div class="bar-fill" id="barFill"></div></div>
+      <p id="percent">0%</p>
+      <p class="quote">“Wherever you go becomes a part of you somehow.” — Anita Desai</p>
+    </div>
+  </section>
+
+  <section id="signin" class="page auth">
+    <img class="bg" src="bg.png" alt="">
+    <img class="logo" src="logo.png" alt="Lakbay PH logo">
+    <form class="auth-form" id="signinForm" autocomplete="off">
+      <h2>Welcome Back</h2>
+      <input type="email" id="siEmail" placeholder="Enter your email" required>
+      <input type="password" id="siPass" placeholder="Enter your password" required>
+      <a href="#" class="link" id="toForgot">Forgot password?</a>
+      <p class="msg" id="siMsg"></p>
+      <button type="submit" class="btn-purple">Sign in</button>
+      <p class="switch">Don't have an account? <a href="#" id="toSignup">Sign Up</a></p>
+    </form>
+  </section>
+
+  <section id="signup" class="page auth">
+    <img class="bg" src="signup-bg.png" alt="">
+    <img class="logo" src="logo.png" alt="Lakbay PH logo">
+    <form class="auth-form" id="signupForm" autocomplete="off">
+      <h2>Create your Account</h2>
+      <input type="email" id="suEmail" placeholder="Enter your Email" required>
+      <input type="password" id="suPass" placeholder="Create a password" required minlength="6">
+      <input type="password" id="suPass2" placeholder="Confirm your password" required>
+      <p class="msg" id="suMsg"></p>
+      <button type="submit" class="btn-purple">Sign up</button>
+      <p class="switch">Already have an account? <a href="#" id="toSignin1">Sign In</a></p>
+    </form>
+  </section>
+
+  <section id="forgot" class="page auth">
+    <img class="bg" src="bg.png" alt="">
+    <img class="logo" src="logo.png" alt="Lakbay PH logo">
+    <form class="auth-form" id="forgotForm" autocomplete="off">
+      <h2>Reset your Password</h2>
+      <input type="email" id="fpEmail" placeholder="Enter your registered email" required>
+      <input type="password" id="fpPass" placeholder="Enter new password" required minlength="6">
+      <input type="password" id="fpPass2" placeholder="Confirm new password" required>
+      <p class="msg" id="fpMsg"></p>
+      <button type="submit" class="btn-purple">Save new password</button>
+      <p class="switch"><a href="#" id="toSignin2">Back to Sign In</a></p>
+    </form>
+  </section>
+
+  <section id="loggedout" class="page">
+    <img class="bg" src="loggedout-bg.jpg" alt="">
+    <img class="lo-logo" src="logo.png" alt="Lakbay PH logo">
+    <aside class="sidebar" data-active="logout">
+        <a href="#" data-go="account"><span class="ico">&#128100;</span>Account</a>
+        <a href="#" data-go="tickets"><span class="ico">&#127915;</span>My Tickets</a>
+        <a href="#" data-go="favourite"><span class="ico">&#9825;</span>Favourite</a>
+        <a href="#" data-go="messages"><span class="ico">&#9993;</span>Messages</a>
+        <a href="#" data-go="transactions"><span class="ico">&#128179;</span>Transaction</a>
+        <a href="#" class="active" data-logout="1"><span class="ico">&#9099;</span>Log out</a>
+      </aside>
+
+    <div class="lo-card">
+      <img class="lo-photo" src="loggedout-couple.jpg" alt="Two travelers resting on a mountain trail">
+      <h2 class="lo-title">You've been logged out!</h2>
+      <p class="lo-thanks">Thank you for using Lakbay PH!<br>We hope to see you again soon!</p>
+      <div class="lo-actions">
+        <button type="button" class="lo-btn" id="loHome">&#127968; Go to Homepage</button>
+        <button type="button" class="lo-btn" id="loLogin">&#128273; Log in again</button>
+      </div>
+    </div>
+  </section>
+
+  <div id="site" class="page">
+    <header class="nav">
+      <img class="logo" src="logo.png" alt="Lakbay PH logo">
+      <nav>
+        <a href="#" data-go="home" class="active">HOME</a>
+        <a href="#" data-go="flights">FLIGHTS</a>
+        <a href="#" data-go="explore">EXPLORE</a>
+        <a href="#" data-go="about">ABOUT US</a>
+        <a href="#" data-go="contact">CONTACT</a>
+      </nav>
+    </header>
+
+    <section id="home" class="view active">
+      <div class="slide active" data-name="Palawan">
+        <img class="bg" src="palawan.jpg" alt="Palawan">
+        <div class="hero">
+          <h1>PALAWAN</h1>
+          <p>Palawan's history spans over 50,000 years, from prehistoric human settlements to colonial rule and modern times, shaped by Indigenous cultures, trade, and global influences.</p>
+          <button class="btn-learn">Learn More</button>
+        </div>
+        <div class="detail">
+          <img class="bg" src="1.jpg" alt="">
+          <div class="detail-head">
+            <h1>PALAWAN</h1>
+            <h2>Discover in Palawan</h2>
+            <p>Where crystal-clear water meets breathtaking island adventures.</p>
+          </div>
+          <div class="cards">
+            <article><img src="elnido.jpg" alt="El Nido"><h3>El Nido</h3><p>Island hopping, lagoons, and hidden beaches.</p></article>
+            <article><img src="sanvicente.jpg" alt="San Vicente"><h3>San Vicente</h3><p>Relax on beautiful stretches of white sand.</p></article>
+            <article><img src="coron.jpg" alt="Coron"><h3>Coron</h3><p>Beautiful lakes, limestone cliffs, and diving.</p></article>
+          </div>
+          <button class="btn-book" data-dest="Palawan">BOOK NOW</button>
+          <button class="btn-back">← Back</button>
+        </div>
+      </div>
+
+      <div class="slide active" data-name="Albay">
+        <img class="bg" src="albay.jpg" alt="Albay">
+        <div class="hero">
+          <h1>ALBAY</h1>
+          <p>Albay is a province in the Bicol Region of the Philippines on the southeastern part of Luzon Island, featuring a land area of about 2,575.77 square kilometers and a population of 1,374,768 as of the 2020 Census. Its capital and regional center is Legazpi City.</p>
+          <button class="btn-learn">Learn More</button>
+        </div>
+        <div class="detail">
+          <img class="bg" src="2.jpg" alt="">
+          <div class="detail-head">
+            <h1>ALBAY</h1>
+            <h2>Discover in Albay</h2>
+            <p>Discover it’s natural wonder, rich culture and unforgettable experience.</p>
+          </div>
+          <div class="cards">
+            <article><img src="mayon.jpg" alt="El Nido"><h3>El Nido</h3><p>Island hopping, lagoons, and hidden beaches.</p></article>
+            <article><img src="cagsawa.jpg" alt="San Vicente"><h3>San Vicente</h3><p>Relax on beautiful stretches of white sand.</p></article>
+            <article><img src="whaleshark.jpg" alt="Coron"><h3>Coron</h3><p>Beautiful lakes, limestone cliffs, and diving.</p></article>
+          </div>
+          <button class="btn-book" data-dest="Palawan">BOOK NOW</button>
+          <button class="btn-back">← Back</button>
+        </div>
+      </div>
+
+      <!-- Slide 3: BAGUIO -->
+      <div class="slide" data-name="Baguio">
+        <img class="bg" src="baguio.jpg" alt="Baguio">
+        <div class="hero">
+          <h1>BAGUIO</h1>
+          <p>Baguio is a highly urbanized highland city in northern Luzon, Philippines, best known as the "Summer Capital of the Philippines" and the "City of Pines".</p>
+          <button class="btn-learn">Learn More</button>
+        </div>
+        <div class="detail">
+          <img class="bg" src="3.jpg" alt="">
+          <div class="detail-head">
+            <h1>BAGUIO</h1>
+            <h2>Explore more with Baguio</h2>
+            <p>Strawberry Farm is in nearby La Trinidad, Benguet, not Baguio City proper.</p>
+          </div>
+          <div class="cards">
+            <article><img src="stonekingdom.jpg" alt="Igorot Stone Kingdom"><h3>Igorot Stone Kingdom</h3><p>Explore unique Igorot-inspired structures.</p></article>
+            <article><img src="botanical.jpg" alt="Botanical Garden"><h3>Botanical Garden</h3><p>Explore beautiful flowers and gardens.</p></article>
+            <article><img src="strawberry.jpg" alt="Strawberry Farm"><h3>Strawberry Farm</h3><p>Pick fresh strawberries and enjoy treats.</p></article>
+          </div>
+          <button class="btn-book" data-dest="Baguio">BOOK NOW</button>
+          <button class="btn-back">← Back</button>
+        </div>
+      </div>
+
+      <div class="thumbs">
+        <img src="palawan.jpg" alt="Palawan" data-i="0">
+        <img src="albay.jpg" alt="Albay" data-i="1">
+        <img src="baguio.jpg" alt="Baguio" data-i="2">
+        <button id="nextBtn" aria-label="Next destination">&gt;</button>
+      </div>
+    </section>
+
+    <section id="flights" class="view">
+      <img class="bg" src="flights.jpg" alt="">
+      <div class="flight-wrap">
+        <p class="today" id="today"></p>
+        <h2 class="reserve">RESERVE YOUR JOURNEY</h2>
+
+        <div class="search-panel">
+          <div class="row">
+            <label><input type="radio" name="trip" checked> Round Trip</label>
+            <label><input type="radio" name="trip"> One-way</label>
+            <label><input type="radio" name="trip"> Multi-City</label>
+            <select id="pax" class="pax">
+              <option value="1">1 • Economy</option>
+              <option value="2">2 • Economy</option>
+              <option value="3">3 • Economy</option>
+              <option value="4">4 • Economy</option>
+            </select>
+          </div>
+          <div class="row">
+            <div class="field"><small>Where are you going?</small>
+              <select id="dest">
+                <option value="Palawan">El Nido, Palawan</option>
+                <option value="Albay">Legazpi, Albay</option>
+                <option value="Baguio">Baguio City</option>
+              </select>
+            </div>
+            <div class="field"><small>Check-in</small><input type="date" id="checkin" value="2026-12-22"></div>
+            <div class="field"><small>Check-out</small><input type="date" id="checkout" value="2026-12-26"></div>
+            <button id="searchBtn" class="btn-search">SEARCH</button>
+          </div>
+        </div>
+
+        <div class="tabs">
+          <button class="tab active" data-tab="flightsTab">Flights</button>
+          <button class="tab" data-tab="packageTab">Package</button>
+        </div>
+
+        <div class="results">
+          <div id="flightsTab" class="tabpane active">
+            <div class="list" id="flightList"></div>
+            <aside class="preview">
+              <h4>LIVE ITINERARY PREVIEW</h4>
+              <ul id="itin"></ul>
+            </aside>
+          </div>
+
+          <div id="packageTab" class="tabpane">
+            <div class="discount">15%<br>Discount</div>
+            <div class="list" id="packageList"></div>
+            <aside class="preview">
+              <h4>★ Package Inclusion</h4>
+              <ul class="checks">
+                <li>Round-Trip Flight</li>
+                <li id="paxInc">2 Passengers</li>
+                <li><b>15% Discount</b></li>
+                <li>24/7 Travel Support</li>
+              </ul>
+              <button class="btn-book" id="packBook">BOOK NOW</button>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="payment" class="view">
+      <img class="bg" src="flights.jpg" alt="">
+      <div class="pay-wrap">
+        <h2 class="reserve">PAYMENT</h2>
+
+        <div class="pay-grid" id="payGrid">
+          <div class="pay-box">
+            <h3>Booking Summary</h3>
+            <div id="paySummary"></div>
+          </div>
+
+          <form class="pay-box" id="payForm" autocomplete="off">
+            <h3>Passenger Details</h3>
+            <input type="text" id="payName" placeholder="Full name" required>
+            <input type="email" id="payEmail" placeholder="Email address" required>
+
+            <h3>Payment Method</h3>
+            <div class="methods">
+              <label><input type="radio" name="method" value="gcash" checked> GCash</label>
+              <label><input type="radio" name="method" value="maya"> Maya</label>
+              <label><input type="radio" name="method" value="card"> Credit / Debit Card</label>
+              <label><input type="radio" name="method" value="bank"> Bank Transfer</label>
+            </div>
+
+            <div id="walletFields">
+              <input type="tel" id="payMobile" placeholder="Mobile number (e.g. 09171234567)">
+            </div>
+
+            <div id="cardFields" class="hidden">
+              <input type="text" id="cardNumber" placeholder="Card number" inputmode="numeric" maxlength="19">
+              <div class="two">
+                <input type="text" id="cardExp" placeholder="MM/YY" maxlength="5">
+                <input type="password" id="cardCvv" placeholder="CVV" maxlength="4" inputmode="numeric">
+              </div>
+            </div>
+
+            <p class="msg err" id="payMsg"></p>
+            <div class="pay-actions">
+              <button type="button" class="btn-cancel" id="payCancel">Cancel</button>
+              <button type="submit" class="btn-book">PAY NOW</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="pay-box pay-done hidden" id="payDone">
+          <div class="check">&#10004;</div>
+          <h3>Payment Successful!</h3>
+          <p>Your booking reference</p>
+          <b id="payRef"></b>
+          <div id="doneSummary"></div>
+          <button class="btn-book" id="payHome">BACK TO HOME</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="explore" class="view">
+      <img class="bg" src="explore.jpg" alt="">
+      <aside class="sidebar" data-active="">
+        <a href="#" data-go="account"><span class="ico">&#128100;</span>Account</a>
+        <a href="#" data-go="tickets"><span class="ico">&#127915;</span>My Tickets</a>
+        <a href="#" data-go="favourite"><span class="ico">&#9825;</span>Favourite</a>
+        <a href="#" data-go="messages"><span class="ico">&#9993;</span>Messages</a>
+        <a href="#" data-go="transactions"><span class="ico">&#128179;</span>Transaction</a>
+        <a href="#" data-logout="1"><span class="ico">&#9099;</span>Log out</a>
+      </aside>
+
+      <div class="ex-main">
+        <div class="ex-left">
+          <h2 class="hello">Hello, <span id="helloName">John Brix</span></h2>
+          <p class="welcome">Welcome Back and Explore the World!</p>
+
+          <div class="searchbar">
+            <input type="text" id="exSearch" placeholder="Search destinations">
+            <button id="exSearchBtn">Search</button>
+          </div>
+
+          <div class="section-head">
+            <h3>Popular Destinations</h3>
+            <a href="#" class="view-all">View All</a>
+          </div>
+          <div class="dest-cards" id="popular">
+            <div class="dest-card" data-name="APO ISLAND">
+              <img src="apo.jpg" alt="Apo Island">
+              <h5>APO ISLAND</h5>
+              <div class="meta"><span>Starting at</span><b>₱2,000</b></div>
+            </div>
+            <div class="dest-card" data-name="HINAGDANAN CAVE">
+              <img src="hinagdanan.jpg" alt="Hinagdanan Cave">
+              <h5>HINAGDANAN CAVE</h5>
+              <div class="meta"><span>Starting at</span><b>₱1,920</b></div>
+            </div>
+            <div class="dest-card" data-name="KAWASAN FALLS">
+              <img src="falls.jpg" alt="Kawasan Falls">
+              <h5>KAWASAN FALLS</h5>
+              <div class="meta"><span>Starting at</span><b>₱1,920</b></div>
+            </div>
+            <p class="no-results hidden">No destinations found.</p>
+          </div>
+
+          <div class="section-head">
+            <h3>Top Deals &amp; Offers</h3>
+            <a href="#" class="view-all">View All</a>
+          </div>
+          <div class="dest-cards" id="deals">
+            <div class="dest-card" data-name="INTRAMUROS">
+              <span class="tag">15%</span>
+              <img src="intramuros.jpg" alt="Intramuros">
+              <h5>INTRAMUROS</h5>
+              <div class="meta">
+                <span>&#128205; MANILA</span>
+                <span><b>₱2,959</b> <button class="select-deal">SELECT</button></span>
+              </div>
+            </div>
+            <div class="dest-card" data-name="TAAL LAKE">
+              <span class="tag">20%</span>
+              <img src="taal.jpg" alt="Taal Lake">
+              <h5>TAAL LAKE</h5>
+              <div class="meta">
+                <span>&#128205; BATANGAS</span>
+                <span><b>₱2,959</b> <button class="select-deal">SELECT</button></span>
+              </div>
+            </div>
+            <div class="dest-card" data-name="MT. PULAG">
+              <span class="tag">30%</span>
+              <img src="mtpulag.jpg" alt="Mt. Pulag">
+              <h5>MT. PULAG</h5>
+              <div class="meta">
+                <span>&#128205; BENGUET</span>
+                <span><b>₱2,959</b> <button class="select-deal">SELECT</button></span>
+              </div>
+            </div>
+            <p class="no-results hidden">No destinations found.</p>
+          </div>
+
+          <div class="deal-pick hidden" id="dealPick">
+            <img id="dealImg" src="" alt="">
+            <div class="deal-info">
+              <h4 id="dealName"></h4>
+              <small id="dealLoc"></small>
+              <b id="dealPrice"></b>
+            </div>
+            <div class="deal-actions">
+              <button class="btn-book" id="dealBook">BOOK NOW</button>
+              <button class="btn-cancel" id="dealClose">Close</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="ex-right">
+          <h4>Available Dates</h4>
+          <div class="calendar">
+            <div class="cal-head">
+              <button id="calPrev" aria-label="Previous month">&#9664;</button>
+              <span id="calTitle"></span>
+              <button id="calNext" aria-label="Next month">&#9654;</button>
+            </div>
+            <div class="cal-grid" id="calGrid"></div>
+          </div>
+
+          <div class="section-head">
+            <h4>BOOKINGS</h4>
+            <a href="#" class="view-all">View All</a>
+          </div>
+          <div id="bookings">
+            <div id="savedTrips"></div>
+            <p class="year">2025</p>
+            <div class="booking"><img src="cebu.jpg" alt="Cebu"><div><b>Cebu</b><small>21 Apr - 14 June</small></div></div>
+            <div class="booking"><img src="batanes.jpg" alt="Batanes"><div><b>Batanes</b><small>8 Sept - 12 Dec</small></div></div>
+            <p class="year">2024</p>
+            <div class="booking"><img src="vigan.jpg" alt="Vigan"><div><b>Vigan</b><small>1 May - 19 Aug</small></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="account" class="view">
+      <img class="bg" src="account.jpg" alt="">
+      <aside class="sidebar" data-active="account">
+        <a href="#" class="active" data-go="account"><span class="ico">&#128100;</span>Account</a>
+        <a href="#" data-go="tickets"><span class="ico">&#127915;</span>My Tickets</a>
+        <a href="#" data-go="favourite"><span class="ico">&#9825;</span>Favourite</a>
+        <a href="#" data-go="messages"><span class="ico">&#9993;</span>Messages</a>
+        <a href="#" data-go="transactions"><span class="ico">&#128179;</span>Transaction</a>
+        <a href="#" data-logout="1"><span class="ico">&#9099;</span>Log out</a>
+      </aside>
+
+      <div class="acc-main">
+        <h2>Account</h2>
+        <p class="sub">Manage your account preferences and information.</p>
+
+        <div class="acc-grid">
+          <div class="box profile">
+            <img class="avatar" src="avatar.jpg" alt="Profile photo">
+            <div class="who">
+              <b id="accName">John Brix D. Lugasan</b>
+              <span id="accEmail">jlugasan581@gmail.com</span>
+              <small class="verified">&#10004; Verified Account</small>
+            </div>
+            <div class="plus">
+              <span class="badge-plus">&#11088; Lakbay Plus</span>
+              <span class="loc">&#128205; Manila, Philippines</span>
+            </div>
+            <button class="btn-edit" id="editProfile">&#9998; Edit Profile</button>
+          </div>
+
+          <div class="box stats">
+            <h4>Your Travel Stats</h4>
+            <div class="stat"><b id="statVisited">12</b><span>Destinations Visited</span></div>
+            <div class="stat"><b id="statBookings">7</b><span>Total Bookings</span></div>
+          </div>
+
+          <div class="box info">
+            <h4 class="pill">Personal Information</h4>
+            <label>Full Name <input id="inName" value="John Brix D. Lugasan" readonly></label>
+            <label>Email Address <input id="inEmail" value="jlugasan581@gmail.com" readonly></label>
+            <label>Phone Number <input id="inPhone" value="09678934511" readonly></label>
+            <label>Member Since <span id="inSince">Aug 2025</span></label>
+          </div>
+
+          <div class="box actions">
+            <h4 class="pill">Quick Actions</h4>
+            <button class="row-btn" id="changePass">&#128274; Change Password</button>
+            <div class="row-btn">
+              <span>&#128276; Notifications</span>
+              <input type="checkbox" id="notifToggle" checked>
+            </div>
+            <div class="row-btn">
+              <span>&#9728; Theme Mode</span>
+              <select id="themeSelect">
+                <option value="light">Light</option>
+                <option value="dark">Dark</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="box memories">
+            <div class="section-head">
+              <h4>Travel Memories</h4>
+              <a href="#" class="view-all" id="seeAllMemories">See All &rarr;</a>
+            </div>
+            <p class="sub-dark">Your journeys across the Philippines!</p>
+            <div class="mem-row">
+              <figure><img src="boracay.jpg" alt="Boracay"><figcaption>&#128205; Boracay</figcaption></figure>
+              <figure><img src="iloilo.jpg" alt="Iloilo"><figcaption>&#128205; Iloilo</figcaption></figure>
+              <figure><img src="dlangopo.jpg" alt="Dlangopo"><figcaption>&#128205; Dlangopo</figcaption></figure>
+              <figure><img src="basilan.jpg" alt="Basilan"><figcaption>&#128205; Basilan</figcaption></figure>
+            </div>
+          </div>
+
+          <div class="box discover">
+            <img class="bg" src="discover.jpg" alt="">
+            <div class="discover-text">
+              <b>Discover More of the Philippines</b>
+              <button class="btn-learn" data-go="home">Plan Your Next Trip &rarr;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gallery hidden" id="memGallery">
+        <div class="gallery-box">
+          <div class="gallery-head">
+            <h3>Travel Memories</h3>
+            <button type="button" id="memClose" aria-label="Close">&#10005;</button>
+          </div>
+          <div class="gallery-grid" id="memGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tickets" class="view">
+      <img class="bg" src="tickets-bg.jpg" alt="">
+      <aside class="sidebar" data-active="tickets">
+        <a href="#" data-go="account"><span class="ico">&#128100;</span>Account</a>
+        <a href="#" class="active" data-go="tickets"><span class="ico">&#127915;</span>My Tickets</a>
+        <a href="#" data-go="favourite"><span class="ico">&#9825;</span>Favourite</a>
+        <a href="#" data-go="messages"><span class="ico">&#9993;</span>Messages</a>
+        <a href="#" data-go="transactions"><span class="ico">&#128179;</span>Transaction</a>
+        <a href="#" data-logout="1"><span class="ico">&#9099;</span>Log out</a>
+      </aside>
+
+      <div class="acc-main tk-main">
+        <h2>My Tickets</h2>
+        <p class="sub">View and manage your travel tickets.</p>
+
+        <div class="tk-tabs">
+          <button class="tk-tab active" data-pane="tkUpcoming">Upcoming (2)</button>
+          <button class="tk-tab" data-pane="tkPast">Past Trips (5)</button>
+          <button class="tk-tab" data-pane="tkCancelled">Cancelled (1)</button>
+        </div>
+
+        <div class="tk-pane active" id="tkUpcoming">
+          <div class="ticket" data-name="Sunken Cemetery, Camiguin" data-type="Round Trip • 1 Adult" data-dates="1 Apr - 26 May" data-ref="LBP-2026-04101">
+            <img src="sunken.jpg" alt="Sunken Cemetery, Camiguin">
+            <div class="ticket-info">
+              <h4>Sunken Cemetery, Camiguin</h4>
+              <small>Round Trip • 1 Adult</small>
+              <small>&#128197; 1 Apr - 26 May</small>
+              <span class="badge-ok">Confirmed</span>
+            </div>
+            <div class="ticket-side"><button class="btn-details">View Details &rarr;</button></div>
+          </div>
+
+          <div class="ticket" data-name="Philippine Eagle Center, Davao" data-type="Round Trip • 1 Adult" data-dates="9 July - 12 Sept" data-ref="LBP-2026-04102">
+            <img src="eagle.jpg" alt="Philippine Eagle Center, Davao">
+            <div class="ticket-info">
+              <h4>Philippine Eagle Center, Davao</h4>
+              <small>Round Trip • 1 Adult</small>
+              <small>&#128197; 9 July - 12 Sept</small>
+              <span class="badge-ok">Confirmed</span>
+            </div>
+            <div class="ticket-side"><button class="btn-details">View Details &rarr;</button></div>
+          </div>
+
+          <div class="tk-help">
+            <span class="info-ico">i</span>
+            <div>
+              Need help with your ticket?<br>
+              <a href="#" data-go="contact">Contact our support team &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="tk-pane" id="tkPast">
+          <div class="tk-panel">
+            <div class="tk-panel-head">
+              <span class="tk-icon">&#10004;</span>
+              <div><b>Past Trips</b><small>Your completed trips.</small></div>
+              <select class="tk-filter" id="tkFilter">
+                <option value="all">All Trips</option>
+                <option value="2026">2026</option>
+                <option value="2025">2025</option>
+              </select>
+            </div>
+
+            <div class="tk-row" data-year="2026">
+              <img src="elnido.jpg" alt="El Nido, Palawan">
+              <div class="tk-where"><b>&#128205; El Nido, Palawan</b><span>Round Trip • 2 Adults</span><span>&#128197; Jun 20 - Jun 24, 2026</span></div>
+              <div class="tk-ref"><small>Booking Ref. No.</small><b>&#9992; LBP-2026-06789</b></div>
+              <div class="tk-status"><span class="pill-ok">&#9679; Completed</span><small>Trip completed on Jun 24, 2026</small></div>
+            </div>
+
+            <div class="tk-row" data-year="2026">
+              <img src="boracay.jpg" alt="Boracay, Aklan">
+              <div class="tk-where"><b>&#128205; Boracay, Aklan</b><span>Round Trip • 2 Adults</span><span>&#128197; Jun 20 - Jun 24, 2026</span></div>
+              <div class="tk-ref"><small>Booking Ref. No.</small><b>&#9992; LBP-2026-06790</b></div>
+              <div class="tk-status"><span class="pill-ok">&#9679; Completed</span><small>Trip completed on Jun 24, 2026</small></div>
+            </div>
+
+            <div class="tk-row" data-year="2026">
+              <img src="albay.jpg" alt="Albay">
+              <div class="tk-where"><b>&#128205; Albay</b><span>Round Trip • 2 Adults</span><span>&#128197; Jun 20 - Jun 24, 2026</span></div>
+              <div class="tk-ref"><small>Booking Ref. No.</small><b>&#9992; LBP-2026-06791</b></div>
+              <div class="tk-status"><span class="pill-ok">&#9679; Completed</span><small>Trip completed on Jun 24, 2026</small></div>
+            </div>
+
+            <div class="tk-row" data-year="2025">
+              <img src="cebu.jpg" alt="Cebu">
+              <div class="tk-where"><b>&#128205; Cebu</b><span>Round Trip • 2 Adults</span><span>&#128197; Apr 21 - Jun 14, 2025</span></div>
+              <div class="tk-ref"><small>Booking Ref. No.</small><b>&#9992; LBP-2025-03312</b></div>
+              <div class="tk-status"><span class="pill-ok">&#9679; Completed</span><small>Trip completed on Jun 14, 2025</small></div>
+            </div>
+
+            <div class="tk-row" data-year="2025">
+              <img src="batanes.jpg" alt="Batanes">
+              <div class="tk-where"><b>&#128205; Batanes</b><span>Round Trip • 2 Adults</span><span>&#128197; Sep 8 - Dec 12, 2025</span></div>
+              <div class="tk-ref"><small>Booking Ref. No.</small><b>&#9992; LBP-2025-08127</b></div>
+              <div class="tk-status"><span class="pill-ok">&#9679; Completed</span><small>Trip completed on Dec 12, 2025</small></div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="tk-pane" id="tkCancelled">
+          <div class="tk-panel">
+            <div class="tk-panel-head">
+              <span class="tk-icon">&#10006;</span>
+              <div><b>Cancelled Bookings</b><small>Your cancelled trips are listed here.</small></div>
+            </div>
+
+            <div class="tk-row">
+              <img src="siargao.jpg" alt="Siargao">
+              <div class="tk-where"><b>&#128205; Siargao</b><span>Round Trip • 2 Adults</span><span>&#128197; Jun 20 - Jun 24, 2026</span></div>
+              <div class="tk-ref"><small>Booking Ref. No.</small><b>LBP-2026-06789</b><small class="muted">Cancelled on May 8, 2026</small></div>
+              <div class="tk-status">
+                <small>Reason:<br>Change in travel plans</small>
+                <small>Refund Status:</small>
+                <span class="pill-refund">Refund Processed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="favourite" class="view">
+      <img class="bg" src="favourites-bg.jpg" alt="">
+      <aside class="sidebar" data-active="favourite">
+        <a href="#" data-go="account"><span class="ico">&#128100;</span>Account</a>
+        <a href="#" data-go="tickets"><span class="ico">&#127915;</span>My Tickets</a>
+        <a href="#" class="active" data-go="favourite"><span class="ico">&#9825;</span>Favourite</a>
+        <a href="#" data-go="messages"><span class="ico">&#9993;</span>Messages</a>
+        <a href="#" data-go="transactions"><span class="ico">&#128179;</span>Transaction</a>
+        <a href="#" data-logout="1"><span class="ico">&#9099;</span>Log out</a>
+      </aside>
+
+      <div class="acc-main fav-main">
+        <h2>Your Favourites</h2>
+        <p class="sub">Save destinations and tours for later.</p>
+
+        <div class="fav-grid">
+          <figure class="fav" data-name="Baguio City"><img src="baguio.jpg" alt="Baguio City"><button class="heart" aria-label="Favourite"></button><figcaption class="fav-name">&#128205; Baguio City</figcaption></figure>
+          <figure class="fav" data-name="Igorot Stone Kingdom"><img src="stonekingdom.jpg" alt="Igorot Stone Kingdom"><button class="heart" aria-label="Favourite"></button><figcaption class="fav-name">&#128205; Igorot Stone Kingdom</figcaption></figure>
+          <figure class="fav" data-name="Botanical Garden"><img src="botanical.jpg" alt="Botanical Garden"><button class="heart" aria-label="Favourite"></button><figcaption class="fav-name">&#128205; Botanical Garden</figcaption></figure>
+          <figure class="fav" data-name="Strawberry Farm"><img src="strawberry.jpg" alt="Strawberry Farm"><button class="heart" aria-label="Favourite"></button><figcaption class="fav-name">&#128205; Strawberry Farm</figcaption></figure>
+          <figure class="fav" data-name="Sky Ranch"><img src="skyranch.jpg" alt="Sky Ranch"><button class="heart" aria-label="Favourite"></button><figcaption class="fav-name">&#128205; Sky Ranch</figcaption></figure>
+
+          <figure class="fav" data-name="Daraga Church"><img src="daraga.jpg" alt="Daraga Church"><button class="heart" aria-label="Favourite"></button><figcaption class="fav-name">&#128205; Daraga Church</figcaption></figure>
+          <figure class="fav" data-name="Cagsawa Ruins"><img src="cagsawa.jpg" alt="Cagsawa Ruins"><button class="heart" aria-label="Favourite"></button><figcaption class="fav-name">&#128205; Cagsawa Ruins</figcaption></figure>
+          <figure class="fav" data-name="Mayon Volcano"><img src="mayon.jpg" alt="Mayon Volcano"><button class="heart" aria-label="Favourite"></button><figcaption class="fav-name">&#128205; Mayon Volcano</figcaption></figure>
+          <figure class="fav" data-name="Whale Shark (Butanding)"><img src="whaleshark.jpg" alt="Whale Shark (Butanding)"><button class="heart" aria-label="Favourite"></button><figcaption class="fav-name">&#128205; Whale Shark (Butanding)</figcaption></figure>
+          <figure class="fav" data-name="Legazpi Boulevard"><img src="legazpi.jpg" alt="Legazpi Boulevard"><button class="heart" aria-label="Favourite"></button><figcaption class="fav-name">&#128205; Legazpi Boulevard</figcaption></figure>
+
+          <figure class="fav" data-name="El Nido"><img src="elnido.jpg" alt="El Nido"><button class="heart" aria-label="Favourite"></button><figcaption class="fav-name">&#128205; El Nido</figcaption></figure>
+          <figure class="fav" data-name="Coron"><img src="coron.jpg" alt="Coron"><button class="heart" aria-label="Favourite"></button><figcaption class="fav-name">&#128205; Coron</figcaption></figure>
+          <figure class="fav" data-name="San Vicente"><img src="sanvicente.jpg" alt="San Vicente"><button class="heart" aria-label="Favourite"></button><figcaption class="fav-name">&#128205; San Vicente</figcaption></figure>
+          <figure class="fav" data-name="Hinagdanan Cave"><img src="hinagdanan.jpg" alt="Hinagdanan Cave"><button class="heart" aria-label="Favourite"></button><figcaption class="fav-name">&#128205; Hinagdanan Cave</figcaption></figure>
+          <figure class="fav" data-name="Apo Island"><img src="apo.jpg" alt="Apo Island"><button class="heart" aria-label="Favourite"></button><figcaption class="fav-name">&#128205; Apo Island</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="messages" class="view">
+      <img class="bg" src="messages-bg.jpg" alt="">
+      <aside class="sidebar" data-active="messages">
+        <a href="#" data-go="account"><span class="ico">&#128100;</span>Account</a>
+        <a href="#" data-go="tickets"><span class="ico">&#127915;</span>My Tickets</a>
+        <a href="#" data-go="favourite"><span class="ico">&#9825;</span>Favourite</a>
+        <a href="#" class="active" data-go="messages"><span class="ico">&#9993;</span>Messages</a>
+        <a href="#" data-go="transactions"><span class="ico">&#128179;</span>Transaction</a>
+        <a href="#" data-logout="1"><span class="ico">&#9099;</span>Log out</a>
+      </aside>
+
+      <div class="acc-main msg-main">
+        <h2>Messages</h2>
+        <p class="sub">Stay connected with our team and get the latest updates.</p>
+
+        <div class="msg-layout">
+          <div class="msg-list">
+            <div class="msg-tabs">
+              <button class="msg-tab active" data-filter="all">All</button>
+              <button class="msg-tab" data-filter="support">Support</button>
+              <button class="msg-tab" data-filter="notifications">Notifications</button>
+            </div>
+
+            <div class="msg-search">
+              <div class="search-field">
+                <span>&#128269;</span>
+                <input type="text" id="msgSearch" placeholder="Search messages...">
+              </div>
+              <button class="btn-compose" id="msgCompose" aria-label="New message">&#9998;</button>
+            </div>
+
+            <div class="conv-list">
+              <div class="conv active" data-chat="c1" data-cat="notifications">
+                <img src="logo.png" alt="Lakbay Ph">
+                <div class="conv-text">
+                  <b class="conv-name">Lakbay Ph <span class="verified-ico">&#10004;</span></b>
+                  <span class="conv-prev">Your Booking LBP-2026-06789 is confirmed!</span>
+                </div>
+                <div class="conv-meta"><span class="conv-time">2:45 PM</span><span class="badge-unread">1</span></div>
+              </div>
+
+              <div class="conv" data-chat="c2" data-cat="notifications">
+                <img src="explore-updates.jpg" alt="Explore Updates">
+                <div class="conv-text">
+                  <b class="conv-name">Explore Updates</b>
+                  <span class="conv-prev">New travel destinations in the Philippines!</span>
+                </div>
+                <div class="conv-meta"><span class="conv-time">Yesterday</span></div>
+              </div>
+
+              <div class="conv" data-chat="c3" data-cat="support">
+                <img src="support.jpg" alt="Lakbay Ph Support">
+                <div class="conv-text">
+                  <b class="conv-name">Lakbay Ph Support</b>
+                  <span class="conv-prev">Your refund is now processed.</span>
+                </div>
+                <div class="conv-meta"><span class="conv-time">June 20</span></div>
+              </div>
+
+              <div class="conv" data-chat="c4" data-cat="notifications">
+                <img src="logo.png" alt="Lakbay Ph">
+                <div class="conv-text">
+                  <b class="conv-name">Lakbay Ph <span class="verified-ico">&#10004;</span></b>
+                  <span class="conv-prev">Thank you for choosing LAKBAY PH!</span>
+                </div>
+                <div class="conv-meta"><span class="conv-time">June 18</span></div>
+              </div>
+
+              <p class="no-results hidden" id="convEmpty">No messages found.</p>
+            </div>
+          </div>
+
+          <div class="msg-chat">
+            <div class="chat-head">
+              <img id="chatAvatar" src="logo.png" alt="Lakbay Ph">
+              <div>
+                <b id="chatName">Lakbay Ph <span class="verified-ico">&#10004;</span></b>
+                <small class="online">&#9679; Online</small>
+              </div>
+            </div>
+
+            <div class="chat-body" id="chatBody">
+              <div class="chat active" id="c1">
+                <div class="bubble-row">
+                  <img class="chat-avatar" src="logo.png" alt="Lakbay Ph">
+                  <div class="bubble">
+                    <p>Your Booking LBP-2026-06789 is confirmed!<br>Here are the details:</p>
+                    <div class="bubble-card">
+                      <img src="elnido.jpg" alt="El Nido, Palawan">
+                      <div>
+                        <b>&#128205; El Nido, Palawan</b>
+                        <small>&#128197; Jun 20 - Jun 24, 2026</small>
+                        <small>&#128100; 2 Adults</small>
+                      </div>
+                    </div>
+                    <small class="time">2:45 PM</small>
+                  </div>
+                </div>
+
+                <div class="bubble-row sent">
+                  <div class="bubble"><p>Thank you!</p><small class="time">2:47 PM</small></div>
+                  <img class="chat-avatar" src="avatar.jpg" alt="You">
+                </div>
+
+                <div class="bubble-row">
+                  <img class="chat-avatar" src="logo.png" alt="Lakbay Ph">
+                  <div class="bubble">
+                    <p>You're Welcome! If you have any questions, feel free to reach out anytime. Happy Travels!</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="chat" id="c2">
+                <div class="bubble-row">
+                  <img class="chat-avatar" src="explore-updates.jpg" alt="Explore Updates">
+                  <div class="bubble">
+                    <p>New travel destinations in the Philippines!</p>
+                    <div class="bubble-card">
+                      <img src="apo.jpg" alt="Apo Island">
+                      <div><b>&#128205; Apo Island</b><small>Starting at ₱2,000</small></div>
+                    </div>
+                    <small class="time">Yesterday</small>
+                  </div>
+                </div>
+              </div>
+
+              <div class="chat" id="c3">
+                <div class="bubble-row">
+                  <img class="chat-avatar" src="support.jpg" alt="Lakbay Ph Support">
+                  <div class="bubble">
+                    <p>Your refund is now processed.</p>
+                    <small class="time">June 20</small>
+                  </div>
+                </div>
+              </div>
+
+              <div class="chat" id="c4">
+                <div class="bubble-row">
+                  <img class="chat-avatar" src="logo.png" alt="Lakbay Ph">
+                  <div class="bubble">
+                    <p>Thank you for choosing LAKBAY PH!</p>
+                    <small class="time">June 18</small>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="chat-input">
+              <div class="input-field">
+                <button type="button" class="icon-btn" id="msgEmoji" aria-label="Emoji">&#128512;</button>
+                <input type="text" id="msgInput" placeholder="Type a message...">
+                <button type="button" class="icon-btn" id="msgAttach" aria-label="Attach file">&#128206;</button>
+              </div>
+              <button type="button" class="btn-send" id="msgSend" aria-label="Send">&#10148;</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="transactions" class="view">
+      <img class="bg" src="transactions-bg.jpg" alt="">
+      <aside class="sidebar" data-active="transactions">
+        <a href="#" data-go="account"><span class="ico">&#128100;</span>Account</a>
+        <a href="#" data-go="tickets"><span class="ico">&#127915;</span>My Tickets</a>
+        <a href="#" data-go="favourite"><span class="ico">&#9825;</span>Favourite</a>
+        <a href="#" data-go="messages"><span class="ico">&#9993;</span>Messages</a>
+        <a href="#" class="active" data-go="transactions"><span class="ico">&#128179;</span>Transaction</a>
+        <a href="#" data-logout="1"><span class="ico">&#9099;</span>Log out</a>
+      </aside>
+
+      <div class="acc-main tx-main">
+        <h2>Your Transactions</h2>
+        <p class="sub">Track your bookings and payments.</p>
+
+        <div class="tx-tabs">
+          <button class="tx-tab active" data-pane="txAll">All</button>
+          <button class="tx-tab" data-pane="txBookings">Bookings</button>
+          <button class="tx-tab" data-pane="txPayments">Payments</button>
+          <button class="tx-tab" data-pane="txRefunds">Refunds</button>
+        </div>
+
+        <div class="tx-pane active" id="txAll">
+          <div class="tk-panel">
+            <table class="tx-table">
+              <thead>
+                <tr><th>Type</th><th>Reference Number</th><th>Details</th><th>Date</th><th>Amount</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>&#128197; Booking</td><td>LBP-2026-06789</td>
+                  <td class="left"><b>El Nido, Palawan</b><small>Jun 20 - Jun 24, 2026 • 2 Adults</small></td>
+                  <td>June 10, 2026<small>10:24 AM</small></td><td>₱3,500</td>
+                  <td><span class="st ok">&#9679; Confirmed</span></td>
+                </tr>
+                <tr>
+                  <td>&#128179; Payment</td><td>PMT-2026-05764</td>
+                  <td class="left"><b>Boracay, Aklan</b><small>via GCash</small></td>
+                  <td>June 10, 2026<small>10:24 AM</small></td><td>₱3,500</td>
+                  <td><span class="st ok">&#9679; Paid</span></td>
+                </tr>
+                <tr>
+                  <td>&#8635; Refund</td><td>RFD-2026-03210</td>
+                  <td class="left"><b>Cebu</b><small>Refund via Maya</small></td>
+                  <td>June 10, 2026<small>10:24 AM</small></td><td>₱3,500</td>
+                  <td><span class="st ok">&#9679; Refunded</span></td>
+                </tr>
+                <tr>
+                  <td>&#128197; Booking</td><td>LBP-2026-02876</td>
+                  <td class="left"><b>Siargao</b><small>Jun 20 - Jun 24, 2026 • 1 Adult</small></td>
+                  <td>June 10, 2026<small>10:24 AM</small></td><td>₱3,500</td>
+                  <td><span class="st up">&#9992; Upcoming</span></td>
+                </tr>
+                <tr>
+                  <td>&#8635; Refund</td><td>RFD-2026-02765</td>
+                  <td class="left"><b>Albay</b><small>Refund via UnionBank</small></td>
+                  <td>June 10, 2026<small>10:24 AM</small></td><td>₱3,500</td>
+                  <td><span class="st ok">&#9679; Refunded</span></td>
+                </tr>
+                <tr>
+                  <td>&#128179; Payment</td><td>PMT-2026-04567</td>
+                  <td class="left"><b>Baguio</b><small>via MariBank</small></td>
+                  <td>June 10, 2026<small>10:24 AM</small></td><td>₱3,500</td>
+                  <td><span class="st wait">&#128339; Pending</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="tx-pane" id="txBookings">
+          <div class="tk-panel">
+            <div class="tk-panel-head">
+              <span class="big-ico">&#128197;</span>
+              <div><b class="big-title">Your Bookings</b></div>
+              <select class="tk-filter" id="bkFilter">
+                <option value="all">All Bookings</option>
+                <option value="confirmed">Confirmed</option>
+                <option value="upcoming">Upcoming</option>
+                <option value="pending">Pending</option>
+              </select>
+            </div>
+            <table class="tx-table">
+              <thead>
+                <tr><th>Booking no.</th><th>Destination</th><th>Travel Date</th><th>Amount</th><th>Status</th></tr>
+              </thead>
+              <tbody>
+                <tr data-status="confirmed">
+                  <td class="left"><img src="elnido.jpg" alt="El Nido, Palawan">LBP-2026-06789</td>
+                  <td>El Nido, Palawan</td><td>Jun 20 - Jun 24, 2026</td><td>₱3,500</td>
+                  <td><span class="st ok">&#9679; Confirmed</span></td>
+                </tr>
+                <tr data-status="upcoming">
+                  <td class="left"><img src="boracay.jpg" alt="Boracay, Aklan">LBP-2026-06788</td>
+                  <td>Boracay, Aklan</td><td>Jun 20 - Jun 24, 2026</td><td>₱4,800</td>
+                  <td><span class="st up">&#9992; Upcoming</span></td>
+                </tr>
+                <tr data-status="pending">
+                  <td class="left"><img src="cebu.jpg" alt="Cebu">LBP-2026-06787</td>
+                  <td>Cebu</td><td>Jun 20 - Jun 24, 2026</td><td>₱2,600</td>
+                  <td><span class="st wait">&#128339; Pending</span></td>
+                </tr>
+                <tr data-status="confirmed">
+                  <td class="left"><img src="siargao.jpg" alt="Siargao">LBP-2026-06786</td>
+                  <td>Siargao</td><td>Jun 20 - Jun 24, 2026</td><td>₱5,200</td>
+                  <td><span class="st ok">&#9679; Confirmed</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="tx-pane" id="txPayments">
+          <!-- QR payment -->
+          <div class="pay-view active" id="payQr">
+            <div class="qr-grid">
+              <div class="qr-left">
+                <div class="tk-panel qr-card">
+                  <h3>QR Payment</h3>
+                  <small>Scan the QR code using your preferred e-wallet app</small>
+                  <div class="qr-trip">
+                    <img src="elnido.jpg" alt="El Nido, Palawan">
+                    <div>
+                      <b>El Nido, Palawan</b>
+                      <strong>Round Trip - 2 Adults</strong>
+                      <span>&#128197; Jun 20 - Jun 24, 2026</span>
+                      <span>&#9992; 4 Days and 3 Nights</span>
+                    </div>
+                  </div>
+                  <small class="ref-label">Booking Reference No.</small>
+                  <span class="ref-pill">LBP-2026-06789</span>
+                </div>
+
+                <div class="tk-panel sum-card">
+                  <h4>&#128179; Payment Summary</h4>
+                  <div class="sum-line"><span>Based Fare</span><span>₱3,000.00</span></div>
+                  <div class="sum-line"><span>Taxes &amp; Fees</span><span>₱500.00</span></div>
+                  <div class="sum-total"><span>Total:</span><span>₱3,500.00</span></div>
+                </div>
+              </div>
+
+              <div class="qr-right">
+                <div class="qr-bar">&#9638; Scan QR Code to Pay</div>
+                <div class="qr-body">
+                  <img class="qr-img" src="qr-code.png" alt="QR code for payment">
+                  <div class="banks">
+                    <button type="button" class="bank on" data-bank="MariBank"><img src="maribank.png" alt="MariBank"></button>
+                    <button type="button" class="bank" data-bank="GCash"><img src="gcash.png" alt="GCash"></button>
+                    <button type="button" class="bank" data-bank="Maya"><img src="maya.png" alt="Maya"></button>
+                    <button type="button" class="bank" data-bank="UnionBank"><img src="unionbank.png" alt="UnionBank"></button>
+                  </div>
+                  <button type="button" class="btn-book" id="qrPaid">I've Paid &rarr;</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pay-view" id="payReceipt">
+            <div class="rc-grid">
+              <div class="rc-main">
+                <div class="rc-head">
+                  <h3>RECEIPT</h3>
+                  <small>Your Booking has been successfully confirmed</small>
+                </div>
+                <div class="rc-body">
+                  <div class="rc-trip">
+                    <img src="elnido.jpg" alt="El Nido, Palawan">
+                    <div class="rc-info">
+                      <b>El Nido, Palawan</b>
+                      <strong>Round Trip - 2 Adults</strong>
+                      <span>&#128197; Jun 20 - Jun 24, 2026</span>
+                      <span>&#9992; 4 Days and 3 Nights</span>
+                    </div>
+                    <div class="rc-side">
+                      <span class="st ok">&#9679; Confirmed</span>
+                      <div class="ref-box"><small>Booking Reference No.</small><b>LBP-2026-06789</b></div>
+                    </div>
+                  </div>
+
+                  <div class="rc-people">
+                    <div><small>&#128100; Passenger</small><b id="rcName">Brix Lugasan</b></div>
+                    <div><small>&#9993; Email</small><b id="rcEmail">jlugasan581@gmail.com</b></div>
+                    <div><small>&#9992; Trip Type</small><b>Round Trip</b></div>
+                  </div>
+
+                  <div class="rc-thanks">
+                    <span class="luggage">&#129523;</span>
+                    <div>
+                      <b>Thank you for choosing LAKBAY PH!</b>
+                      <small>May your journey be safe and memorable! &#128153;</small>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="rc-side-panel">
+                <div class="rc-total">Total Amount Paid<b>₱3,500.00</b></div>
+                <div class="rc-sum">
+                  <small class="blue">Payment Summary</small>
+                  <div class="sum-line"><span>Based Fare</span><span>₱3,000.00</span></div>
+                  <div class="sum-line"><span>Taxes &amp; Fees</span><span>₱500.00</span></div>
+                  <div class="sum-total"><span>Total:</span><span>₱3,500.00</span></div>
+                  <hr>
+                  <div class="rc-line"><span>&#128091;</span><div><small class="blue">Payment Method</small><b id="rcMethod">MariBank</b></div></div>
+                  <div class="rc-line"><span>&#128197;</span><div><small class="blue">Date of Payment</small><b>Jun 20 - Jun 24, 2026</b></div></div>
+                  <hr>
+                  <div class="rc-actions">
+                    <button type="button" class="btn-book" id="rcDownload">&#11015; Download Receipt</button>
+                    <button type="button" class="btn-cancel" data-go="home">Go to Homepage</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tx-pane" id="txRefunds">
+          <div class="tk-panel">
+            <div class="tk-panel-head">
+              <span class="big-ico">&#8635;</span>
+              <div><b class="big-title">Your Refund Requests</b></div>
+              <select class="tk-filter" id="rfFilter">
+                <option value="all">All Status</option>
+                <option value="processing">Processing</option>
+                <option value="refunded">Refunded</option>
+              </select>
+            </div>
+
+            <div class="refund" data-status="processing">
+              <div class="tk-row">
+                <img class="rf-img" src="mayon.jpg" alt="Mayon Volcano, Albay">
+                <div class="tk-where"><b>Mayon Volcano, Albay</b><span>&#128205; Round Trip • 2 Adults</span><span>&#128197; Jun 20 - Jun 24, 2026</span></div>
+                <div class="tk-ref"><small>Refund Ref. No.</small><b>RFD-2026-0123</b><small class="muted">Requested on<br>June 23, 2026 • 10:45 AM</small></div>
+                <div class="tk-ref no-left"><small>Refund Amount</small><b class="amt">₱2,500</b></div>
+                <div class="tk-status">
+                  <span class="st proc">&#128339; Processing</span>
+                  <small>Your refund is currently being processed. You'll be notified once it's completed.</small>
+                </div>
+              </div>
+              <div class="steps-wrap">
+                <div class="steps-label"><b>Refund Status</b><small>Here's the current progress of your refund request.</small></div>
+                <div class="steps">
+                  <div class="step done"><span class="dot">&#10004;</span><b>Request Received</b><small>June 23, 2026</small></div>
+                  <div class="step now"><span class="dot">&#8635;</span><b>Processing</b><small>In Progress</small></div>
+                  <div class="step"><span class="dot">&#10004;</span><b>Approved</b></div>
+                  <div class="step"><span class="dot">&#10004;</span><b>Refunded</b></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="refund" data-status="refunded">
+              <div class="tk-row">
+                <img class="rf-img" src="cebu.jpg" alt="Cebu">
+                <div class="tk-where"><b>Cebu</b><span>&#128205; Round Trip • 2 Adults</span><span>&#128197; Jun 20 - Jun 24, 2026</span></div>
+                <div class="tk-ref"><small>Refund Ref. No.</small><b>RFD-2026-03210</b><small class="muted">Refund Amount<br><b class="amt">₱3,500</b></small></div>
+                <div class="tk-ref no-left">
+                  <small>&#127974; Refund Method</small><b class="plain">Maya</b>
+                  <small>&#128197; Refund Date</small><small class="muted">June 23, 2026 • 10:45 AM</small>
+                </div>
+                <div class="tk-status center">
+                  <span class="st ok">&#9679; Refunded</span>
+                  <small>Successfully refunded to your Maya account.</small>
+                </div>
+              </div>
+              <div class="steps-wrap">
+                <div class="steps-label"><b>Refund Status</b><small>Here's the current progress of your refund request.</small></div>
+                <div class="steps">
+                  <div class="step done"><span class="dot">&#10004;</span><b>Request Received</b><small>June 23, 2026</small></div>
+                  <div class="step done"><span class="dot">&#8635;</span><b>Under Review</b><small>June 23, 2026</small></div>
+                  <div class="step done"><span class="dot">&#10004;</span><b>Approved</b></div>
+                  <div class="step done"><span class="dot">&#10004;</span><b>Refunded</b><small>June 23, 2026 • 11:20 AM</small></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="view">
+      <img class="bg" src="about-bg.jpg" alt="Rice terraces in the Philippines">
+      <img class="ab-plane" src="plane.png" alt="Philippine Airlines plane">
+
+      <div class="ab-card">
+        <h2>ABOUT</h2>
+        <h3>LAKBAY PH</h3>
+        <p>
+          Lakbay, we connect young, adventurous travelers from around the globe with the heart of the Philippines
+          through focused, half-day to 3-day tours. Rather than rushing through a crowded checklist, each journey
+          centers on one iconic primary destination such as Palawan, Albay, or Baguio paired with handpicked nearby
+          gems, complete with reliable transportation and passionate local guides so you can immerse yourself in
+          authentic Filipino culture and landscapes hassle-free.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="view">
+      <img class="bg" src="contact-bg.jpg" alt="Sunset over the sea">
+
+      <div class="ct-left">
+        <h2>Do you have a questions? Let's talk.</h2>
+        <p>We are glad that you are here! Now that you have an idea on how we can help you to travel safely without worrying about other stuffs, feel free to book on one of our packages anytime!</p>
+        <p>If you have any questions, kindly answer the form and we'll get back to you as soon as possible.</p>
+
+        <div class="ct-social">
+          <a href="#" class="social" aria-label="Facebook"><img src="facebook.png" alt="Facebook"></a>
+          <a href="#" class="social" aria-label="Instagram"><img src="instagram.png" alt="Instagram"></a>
+          <a href="#" class="social" aria-label="X"><img src="x.png" alt="X"></a>
+          <a href="#" class="social" aria-label="TikTok"><img src="tiktok.png" alt="TikTok"></a>
+        </div>
+
+        <p class="ct-email">Email : <a href="mailto:lakbayph@gmail.com">lakbayph@gmail.com</a></p>
+      </div>
+
+      <form class="ct-form" id="contactForm" autocomplete="off">
+        <label for="ctName">Full name</label>
+        <input type="text" id="ctName" required>
+
+        <label for="ctContact">Contact</label>
+        <input type="text" id="ctContact" required>
+
+        <label for="ctEmail">Email</label>
+        <input type="email" id="ctEmail" required>
+
+        <label for="ctMessage">Message</label>
+        <textarea id="ctMessage" required></textarea>
+
+        <p class="msg" id="ctMsg"></p>
+        <button type="submit" class="ct-submit">Submit</button>
+      </form>
+
+      <p class="ct-foot">
+        &copy; Copyright Lakbay Ph 2026 | All Rights Reserved |
+        <a href="#" id="privacyLink">Privacy Policy</a>
+      </p>
+    </section>
+  </div>
+
+  <div class="lightbox hidden" id="lightbox">
+    <figure>
+      <img id="lbImg" src="" alt="">
+      <figcaption id="lbCap"></figcaption>
+    </figure>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
